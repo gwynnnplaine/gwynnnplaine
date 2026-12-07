@@ -8,6 +8,7 @@ software engineer at [@IndieCampers](https://github.com/IndieCampers) in lisbon 
 
 **stuff i made**
 - [koreader-kindle-style-patches](https://github.com/gwynnnplaine/koreader-kindle-style-patches): kindle-like UI for koreader
+- [pi-rex](https://github.com/gwynnnplaine/pi-rex): control your rexies with pi. it opens [rex](https://www.superlogical.com/rex) panes, starts agents in them, waits for their answers and closes them
 - [pi-github](https://github.com/gwynnnplaine/pi-github): github issues, PRs and code right inside pi, my maintained fork of [maria-rcks/pi-github](https://github.com/maria-rcks/pi-github)
 - [pi-discord-presence](https://github.com/gwynnnplaine/pi-discord-presence): let people know you use the best agent
 
